@@ -2,6 +2,17 @@
   "expo": {
     "name": "notification_app",
     "slug": "notification_app",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "70ee0649-d12d-4791-9e17-78f47b8c6d31"
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/70ee0649-d12d-4791-9e17-78f47b8c6d31"
+    },
+    "android": {},
+    "ios": {}
   }
 }
